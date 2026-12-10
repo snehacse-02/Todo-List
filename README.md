@@ -1,12 +1,12 @@
-## iTask - Your Personal Todo List Manager
+## TaskTrack - Your Personal Todo List Manager
 
-iTask is a full-stack web application designed to help users create, view, update, and delete their daily tasks in an intuitive interface.
+TaskTrack is a full-stack web application designed to help users create, view, update, and delete their daily tasks in an intuitive interface.
 
 ---
 
 ## Overview
 
-iTask provides a simple and responsive UI for managing todos. It features a Node.js/Express backend with MongoDB for data persistence, and a React front-end for interactive task management.
+TaskTrack provides a simple and responsive UI for managing todos. It features a Node.js/Express backend with MongoDB for data persistence, and a React front-end for interactive task management.
 
 - **CRUD Operations**: Create, read, update, and delete todos.
 - **Completion Tracking**: Mark tasks as completed and optionally hide/show completed items.
@@ -86,17 +86,4 @@ iTask provides a simple and responsive UI for managing todos. It features a Node
 5. Click **Delete** to remove a task permanently.
 6. Toggle **Show Completed Ones** to hide or display completed tasks.
 
----
 
-## GitHub Repository
-
-[https://github.com/Prakash97971/Todolist_app](https://github.com/Prakash97971/Todolist-app)
-
----
-
-## Developed By
-
-Prakash Shaw  
-[GitHub Profile](https://github.com/Prakash97971)
-
-![App Screenshot](src/assets/Screenshot%202025-06-23%20015350.png)
